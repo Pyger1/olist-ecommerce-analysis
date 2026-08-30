@@ -16,6 +16,20 @@ This is an end to end analysis of the Olist Brazilian E-Commerce dataset, about 
 - About 8% of delivered orders arrived after the promised date. The slowest states are in the north of Brazil, far from the main distribution centers.
 - Logistics, not the product, looks like the main lever for customer satisfaction in this dataset.
 
+## A few charts
+
+Daily revenue, review score against SLA, and freight cost against review score, in one view:
+
+![Dashboard with daily revenue, review score by SLA and freight cost by review score](images/dashboard.png)
+
+Retention by cohort month. The drop after month 0 is steep, this is a marketplace people buy from once:
+
+![Cohort retention heatmap](images/cohort-retention.png)
+
+The five slowest states by median delivery time, all of them in the north:
+
+![Delivery time by state](images/delivery-time-by-state.png)
+
 ## What the analysis covers
 
 1. Imports
