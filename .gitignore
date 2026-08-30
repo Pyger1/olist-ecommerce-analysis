@@ -1,0 +1,16 @@
+# Raw Olist data, download it from Kaggle instead
+*.csv
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS
+.DS_Store
